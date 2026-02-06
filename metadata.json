@@ -1,0 +1,7 @@
+{
+  "name": "SunCube AI Super Admin",
+  "description": "High-authority command center for monitoring fleet-wide solar infrastructure, technician orchestration, and AI-driven predictive maintenance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
